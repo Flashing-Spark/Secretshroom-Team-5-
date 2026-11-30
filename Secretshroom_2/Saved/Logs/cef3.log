@@ -1,5 +1,51 @@
-[32640:33024:1129/181419.594:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[32640:23676:1129/181419.658:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[32640:33024:1129/181419.674:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[18324:30156:1129/181441.182:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-060B43F8F617E2796383739FFF935219 will be ignored
-[32640:33024:1129/192347.741:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[10672:29040:1129/193851.195:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[10672:30396:1129/193851.246:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[10672:29040:1129/193851.258:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[33028:29548:1129/193923.909:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A1156A1AD4081E473904324A9239F8F5 will be ignored
+[6164:5092:1129/193924.480:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-202CB04BFC22FB83DDB0CA022A009726 will be ignored
+[22400:27164:1129/193924.580:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[10672:30396:1129/200810.348:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:19784:1129/200810.355:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1129/200815.356:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1129/200815.372:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1129/200825.360:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:19784:1129/200825.387:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1129/200845.363:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1129/200845.409:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1129/222205.854:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1129/222205.860:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1129/222210.866:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1129/222210.867:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1129/222220.870:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1129/222220.882:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1129/222240.874:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:19784:1129/222240.894:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:29040:1130/164100.210:ERROR:device_event_log_impl.cc(196)] [16:41:00.209] USB: usb_service_win.cc:705 Got duplicate add event for path: \\?\usb#vid_13d3&pid_56a2#0x0001#{a5dcbf10-6530-11d2-901f-00c04fb951ed}
+[27272:17824:1130/165130.129:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/165130.132:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/165135.137:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/165135.151:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/165145.139:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/165145.168:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/165205.144:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/165205.184:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/172543.561:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/172543.568:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:5460:1130/172548.565:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/172548.591:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/172558.569:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/172558.610:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/172618.574:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/172618.619:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:29040:1130/174318.631:ERROR:device_event_log_impl.cc(196)] [17:43:18.428] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[10672:29040:1130/174320.380:ERROR:device_event_log_impl.cc(196)] [17:43:20.029] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[10672:18852:1130/184208.238:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:19784:1130/184208.268:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/184213.243:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:19784:1130/184213.281:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/184223.249:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/184223.293:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:30396:1130/184243.257:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[27272:17824:1130/184243.308:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10672:29040:1130/185756.365:ERROR:device_event_log_impl.cc(196)] [18:57:56.339] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[10672:29040:1130/212007.882:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
