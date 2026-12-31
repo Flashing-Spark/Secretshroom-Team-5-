@@ -1,20 +1,6 @@
-[44020:43444:1231/024713.286:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[44020:44432:1231/024713.347:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[44020:43444:1231/024713.386:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[30948:29484:1231/024719.059:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A42935C3267664B669DD63E20BFF1849 will be ignored
-[44020:43444:1231/024719.722:ERROR:device_event_log_impl.cc(196)] [02:47:19.396] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
-[44020:43444:1231/032943.607:ERROR:device_event_log_impl.cc(196)] [03:29:43.507] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
-[22288:32736:1231/041638.110:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[44020:43304:1231/041638.115:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[44020:43444:1231/041641.105:ERROR:device_event_log_impl.cc(196)] [04:16:40.799] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
-[44020:45040:1231/041746.901:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[22288:32576:1231/041746.901:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[44020:45040:1231/041751.902:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[22288:32576:1231/041751.911:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[44020:45040:1231/041801.905:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[22288:32576:1231/041801.931:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[44020:45040:1231/041821.908:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[22288:32576:1231/041821.942:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[44020:43444:1231/041850.830:ERROR:device_event_log_impl.cc(196)] [04:18:50.683] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
-[44020:43444:1231/043427.877:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[44020:43444:1231/053002.674:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[53236:52240:1231/180016.375:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[53236:51640:1231/180016.409:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[53236:52240:1231/180016.429:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[43920:52236:1231/180019.964:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A125CA337E577F56607D53E5ACC239C7 will be ignored
+[53236:52240:1231/180023.824:ERROR:device_event_log_impl.cc(196)] [18:00:23.817] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Nie można odnaleźć elementu. (0x490)
+[53236:52240:1231/180259.895:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
